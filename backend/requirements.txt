@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+pypdf
+google-genai
+pillow
+python-dotenv
+python-multipart
+numpy
+torch
+tokenizers
+chromadb
+sentence-transformers
+openpyxl
